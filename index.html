@@ -1,12 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NullNet</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+body {
+    background-color: #8B0000;
+    color: white;
+    font-family: 'Press Start 2P', monospace;
+    margin: 0;
+}
+
+/* TOP BAR */
+.navbar {
+    background-color: black;
+    width: 60%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 20px 0 10px 10px;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* MIDDLE BAR */
+.sub-navbar {
+    background-color: black;
+    width: 95%;
+    height: 70px;
+    margin: 10px 0 0 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+/* RIGHT SIDE */
+.right-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+/* DEFAULT LINKS */
+.sub-navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* SEPARATOR */
+.separator {
+    border-left: 2px solid white;
+    height: 25px;
+}
+
+/* DISCORD — FORCE COLOR (THIS FIXES YOUR ISSUE) */
+a.discord-link {
+    color: #7289DA !important;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a.discord-link:hover {
+    opacity: 0.8;
+}
+
+/* CENTER BOX */
+.info-section {
+    margin-top: 60px;
+    padding: 20px;
+    background-color: black;
+    border-radius: 10px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+</style>
 </head>
+
 <body>
-    <h1>Welcome to thenullnet.github.io</h1>
-    <p>This is the main page of the website.</p>
+
+<div class="navbar">
+    <h1>NullNet</h1>
+</div>
+
+<div class="sub-navbar">
+
+    <div class="left-links"></div>
+
+    <div class="right-links">
+        <a href="/mushroomcli">MushroomCLI</a>
+
+        <div class="separator"></div>
+
+        <a class="discord-link" href="https://discord.gg/fuXCXhRmDU" target="_blank">
+            Discord
+        </a>
+    </div>
+
+</div>
+
+<div class="info-section">
+    <h2>Welcome to NullNet</h2>
+    <p>A simple platform for tools and systems.</p>
+</div>
+
 </body>
 </html>
